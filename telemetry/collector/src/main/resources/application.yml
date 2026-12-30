@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: collector
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+
+telemetry:
+  topics:
+    sensors: telemetry.sensors.v1
+    hubs: telemetry.hubs.v1
