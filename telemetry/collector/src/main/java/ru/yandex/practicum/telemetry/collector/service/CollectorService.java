@@ -23,8 +23,8 @@ public class CollectorService {
     public CollectorService(
             KafkaTemplate<String, SpecificRecord> kafkaTemplate,
             EventMapper eventMapper,
-            @Value("${telemetry.topics.sensors:telemetry.sensors.v1}") String sensorsTopic,
-            @Value("${telemetry.topics.hubs:telemetry.hubs.v1}") String hubsTopic) {
+            @Value("${telemetry.topics.sensors}") String sensorsTopic,
+            @Value("${telemetry.topics.hubs}") String hubsTopic) {
         this.kafkaTemplate = kafkaTemplate;
         this.eventMapper = eventMapper;
         this.sensorsTopic = sensorsTopic;
